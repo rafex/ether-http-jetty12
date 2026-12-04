@@ -15,5 +15,5 @@ jobs:
     with:
       module: ether-http-jetty12
       pom-path: ether-http-jetty12/pom.xml
-      bootstrap-parent-ref: automation/shared-build-parent
+      bootstrap-parent-ref: main
     secrets: inherit
