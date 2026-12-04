@@ -44,12 +44,11 @@ final class JettySecurityHeadersHandler extends Handler.Wrapper {
 
     @Override
     public boolean handle(final Request request, final Response response, final Callback callback) throws Exception {
-        final boolean handled = super.handle(request, response, callback);
         for (final var entry : policy.headers().entrySet()) {
             if (response.getHeaders().get(entry.getKey()) == null) {
                 response.getHeaders().put(entry.getKey(), entry.getValue());
             }
         }
-        return handled;
+        return super.handle(request, response, callback);
     }
 }
