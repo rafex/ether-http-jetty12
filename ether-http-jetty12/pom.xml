@@ -6,14 +6,14 @@
 
 	<parent>
 		<groupId>dev.rafex.ether.parent</groupId>
-		<artifactId>ether-parent</artifactId>
-		<version>9.5.5-SNAPSHOT</version>
-		<relativePath>../../ether-parent/ether-parent/pom.xml</relativePath>
+		<artifactId>ether-build-parent</artifactId>
+		<version>1.0.0</version>
+		<relativePath />
 	</parent>
 
 	<groupId>dev.rafex.ether.http</groupId>
 	<artifactId>ether-http-jetty12</artifactId>
-	<version>9.5.5-SNAPSHOT</version>
+	<version>9.6.2</version>
 
 	<packaging>jar</packaging>
 	<name>${project.artifactId}</name>
