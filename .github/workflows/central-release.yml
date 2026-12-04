@@ -1,0 +1,19 @@
+name: Build Java 25 release candidate
+
+on:
+  pull_request:
+  push:
+    tags:
+      - "v*"
+
+permissions:
+  contents: write
+
+jobs:
+  central-candidate:
+    uses: rafex/ether-deployment-hub/.github/workflows/build-central-candidate.yml@3d5f198d21c702c5832cf0ac5e025556ae3e0d5a # pinned deployment contract
+    with:
+      module: ether-http-jetty12
+      pom-path: ether-http-jetty12/pom.xml
+      bootstrap-parent-ref: main
+    secrets: inherit
