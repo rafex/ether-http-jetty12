@@ -11,7 +11,7 @@ permissions:
 
 jobs:
   central-candidate:
-    uses: rafex/ether-deployment-hub/.github/workflows/build-central-candidate.yml@602ee017f96b20f571fa62577e3d26e20122079f # pinned deployment contract
+    uses: rafex/ether-deployment-hub/.github/workflows/build-central-candidate.yml@6011633fe3de8d977543a4b55f84935341c01c7a # pinned deployment contract
     with:
       module: ether-http-jetty12
       pom-path: ether-http-jetty12/pom.xml
