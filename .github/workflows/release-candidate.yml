@@ -15,13 +15,14 @@ jobs:
       contents: write
       id-token: write
       attestations: write
-    uses: rafex/ether-deployment-hub/.github/workflows/build-central-candidate.yml@e8c5d309e8ec58deb5cb4a63cc6658dc79bc14ff
+    uses: rafex/ether-deployment-hub/.github/workflows/build-central-candidate.yml@9d7cef0bc258831deabe990dd3ec86498930985c
     with:
       module: ether-http-jetty12
       artifact-id: ether-http-jetty12
       artifact-packaging: jar
       pom-path: ether-http-jetty12/pom.xml
       initial-version: 9.6.1
+      hub-ref: 9d7cef0bc258831deabe990dd3ec86498930985c
     secrets:
       GPG_PRIVATE_KEY_B64: ${{ secrets.GPG_PRIVATE_KEY_B64 }}
       MAVEN_GPG_PASSPHRASE: ${{ secrets.MAVEN_GPG_PASSPHRASE }}
